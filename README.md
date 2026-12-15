@@ -10,12 +10,12 @@
 
 **اینترنت آزاد، سریع و امن**
 
-[![Release](https://img.shields.io/github/v/release/amirhosen1234rostami-ai/heizen-pro-vpn?style=for-the-badge&color=ff8c00&label=Release)](https://github.com/amirhosen1234rostami-ai/heizen-pro-vpn/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/amirhosen1234rostami-ai/heizen-pro-vpn/total?style=for-the-badge&color=e63900&label=Downloads)](https://github.com/amirhosen1234rostami-ai/heizen-pro-vpn/releases)
+[![Release](https://img.shields.io/github/v/release/heizen-pro-vpn/heizen-pro-vpn?style=for-the-badge&color=ff8c00&label=Release)](https://github.com/heizen-pro-vpn/heizen-pro-vpn/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/heizen-pro-vpn/heizen-pro-vpn/total?style=for-the-badge&color=e63900&label=Downloads)](https://github.com/heizen-pro-vpn/heizen-pro-vpn/releases)
 ![Android](https://img.shields.io/badge/Android-5.0%2B-ff8c00?style=for-the-badge&logo=android&logoColor=white)
-![Size](https://img.shields.io/badge/APK-45%20MB-e63900?style=for-the-badge)
+![Size](https://img.shields.io/badge/APK-46.6%20MB-e63900?style=for-the-badge)
 
-<a href="https://github.com/amirhosen1234rostami-ai/heizen-pro-vpn/releases/latest">
+<a href="https://github.com/heizen-pro-vpn/heizen-pro-vpn/releases/latest">
   <img src="https://img.shields.io/badge/⬇%20%20دانلود%20APK-ff8c00?style=for-the-badge&logoColor=white" height="48" alt="download"/>
 </a>
 
@@ -66,7 +66,7 @@
 
 | مرحله | توضیح |
 |:---:|---|
-| **۱** | آخرین نسخه را از [Releases](https://github.com/amirhosen1234rostami-ai/heizen-pro-vpn/releases/latest) دانلود کنید |
+| **۱** | آخرین نسخه را از [Releases](https://github.com/heizen-pro-vpn/heizen-pro-vpn/releases/latest) دانلود کنید |
 | **۲** | نصب از منابع ناشناس را فعال کنید |
 | **۳** | برنامه را باز کنید و روی دکمه اتصال بزنید |
 
