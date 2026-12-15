@@ -1,0 +1,8 @@
+name: 💡 پیشنهاد ویژگی
+description: ایده‌ای برای بهتر شدن برنامه
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: پیشنهاد شما}
+    validations: {required: true}
