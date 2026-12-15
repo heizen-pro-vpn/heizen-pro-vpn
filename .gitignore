@@ -1,0 +1,14 @@
+# secrets
+*.jks
+*.keystore
+config.php
+panel/data/*.php
+*.idsig
+# build
+build/
+dex/
+*.apk
+*.class
+# os
+.DS_Store
+Thumbs.db
